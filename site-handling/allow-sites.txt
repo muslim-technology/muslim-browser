@@ -1,0 +1,4 @@
+# Allow list: sites here are never blocked, even if a block list (StevenBlack, EasyList, harmful-sites.txt) has them.
+# Only for wrongly blocked sites. Porda AI still runs on them (to turn Porda AI off on a site, use whitelist-sites.txt).
+# Format: 0.0.0.0 example.com  (exact host; add www.example.com separately if needed)
+# Read by the app from version 1.3.0, refreshed once a day.

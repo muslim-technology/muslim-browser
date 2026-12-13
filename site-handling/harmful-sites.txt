@@ -60,5 +60,7 @@
 0.0.0.0 bwin.com
 0.0.0.0 www.bwin.com
 0.0.0.0 pinnacle.com
+0.0.0.0 bwn88.vip
+0.0.0.0 bk666win.hdaujcw.online
 0.0.0.0 www.pinnacle.com
 0.0.0.0 7555bdt.com
